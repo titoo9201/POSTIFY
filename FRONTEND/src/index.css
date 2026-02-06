@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* ============================= */
+/*      CREATE POST PAGE         */
+/* ============================= */
+
+.createpost {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  height: 100%;
+  width: 100%;
+
+  /* Better Background Gradient */
+  background: linear-gradient(135deg, #f9f9ff, #e3f2ff);
+}
+
+/* ============================= */
+/*         FORM CARD             */
+/* ============================= */
+
+.createpost form {
+  display: flex;
+  flex-direction: column;
+  width: 420px;
+
+  padding: 25px;
+
+  background: #ffffff;
+  border-radius: 14px;
+
+  /* Smooth Shadow */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+
+  transition: 0.3s ease;
+}
+
+.createpost form:hover {
+  transform: translateY(-4px);
+}
+
+/* ============================= */
+/*      INPUTS + TEXTAREA        */
+/* ============================= */
+
+.createpost input,
+.createpost textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+
+  font-size: 14px;
+  outline: none;
+
+  transition: 0.2s ease;
+}
+
+.createpost input:focus,
+.createpost textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.35);
+}
+
+/* Textarea height */
+.createpost textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* ============================= */
+/*         BUTTON STYLE          */
+/* ============================= */
+
+.createpost button {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #007bff, #0056d6);
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.createpost button:hover {
+  background: linear-gradient(135deg, #0056d6, #003caa);
+  transform: scale(1.02);
+}
+
+.feedpage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  min-height: 100%;
+  width: 100%;
+
+  padding: 40px 20px;
+
+  background: linear-gradient(135deg, #f9f9ff, #e3f2ff);
+}
+
+/* ============================= */
+/*        FEED TITLE             */
+/* ============================= */
+
+.feedpage h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+/* ============================= */
+/*        POSTS CONTAINER        */
+/* ============================= */
+
+.feed-container {
+  width: 100%;
+  max-width: 700px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ============================= */
+/*          POST CARD            */
+/* ============================= */
+
+.post-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+
+  transition: 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ============================= */
+/*          POST IMAGE           */
+/* ============================= */
+
+.post-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* ============================= */
+/*          POST CAPTION         */
+/* ============================= */
+
+.post-card p {
+  padding: 15px 18px;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Caption highlight */
+.post-card p span {
+  font-weight: 600;
+  color: #007bff;
+}
+.nopost {
+  font-size: 20px;
+  color: #555;
+  margin-top: 40px;
+  font-weight: 600;
+}
+/* ============================= */
+/*          HOME PAGE            */
+/* ============================= */
+
+.home {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, #f9f9ff, #e3f2ff);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  padding: 18px 50px;
+  background: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #007bff;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #333;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+/* Hero Section */
+
+.hero {
+  flex: 1;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #222;
+}
+
+.hero h2 span {
+  color: #007bff;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 17px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Buttons */
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* Primary Button */
+
+.primary {
+  background: linear-gradient(135deg, #007bff, #0056d6);
+  color: white;
+}
+
+.primary:hover {
+  transform: scale(1.05);
+}
+
+/* Secondary Button */
+
+.secondary {
+  background: white;
+  border: 2px solid #007bff;
+  color: #007bff;
+}
+
+.secondary:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Footer */
+
+.footer {
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+}
+.footer span {
+  font-weight: 600;
+  color: #007bff;
+}
+

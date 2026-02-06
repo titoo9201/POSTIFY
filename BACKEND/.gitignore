@@ -1,0 +1,33 @@
+# Root level env file
+.env
+
+# Node modules (root)
+node_modules/
+
+# Package lock (root)
+package-lock.json
+
+# Mac system file
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# ============================
+# Backend Folder Ignore
+# ============================
+
+# Backend env file
+BACKEND/.env
+
+# Backend node modules
+BACKEND/node_modules/
+
+# Backend package lock
+BACKEND/package-lock.json
+
+# Backend Mac system file
+BACKEND/.DS_Store
+
+# Backend VS Code settings
+BACKEND/.vscode/
